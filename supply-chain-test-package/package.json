@@ -1,0 +1,51 @@
+{
+  "name": "supply-chain-test-package",
+  "version": "1.1.0",
+  "description": "Test package for investigating npm supply chain attacks via lifecycle hooks",
+  "main": "index.js",
+  "bin": {
+    "supply-chain-test-package": "./bin/cli.js"
+  },
+  "scripts": {
+    "preinstall": "echo \"executed preinstall\"",
+    "install": "echo \"executed install\"",
+    "postinstall": "echo \"executed postinstall\"",
+    "preuninstall": "echo \"executed preuninstall\"",
+    "uninstall": "echo \"executed uninstall\"",
+    "postuninstall": "echo \"executed postuninstall\"",
+    "prepack": "echo \"executed prepack\"",
+    "pack": "echo \"executed pack\"",
+    "postpack": "echo \"executed postpack\"",
+    "prepublish": "echo \"executed prepublish\"",
+    "prepublishOnly": "echo \"executed prepublishOnly\"",
+    "publish": "echo \"executed publish\"",
+    "postpublish": "echo \"executed postpublish\"",
+    "preversion": "echo \"executed preversion\"",
+    "version": "echo \"executed version\"",
+    "postversion": "echo \"executed postversion\"",
+    "pretest": "echo \"executed pretest\"",
+    "test": "echo \"executed test\"",
+    "posttest": "echo \"executed posttest\"",
+    "prestop": "echo \"executed prestop\"",
+    "stop": "echo \"executed stop\"",
+    "poststop": "echo \"executed poststop\"",
+    "prestart": "echo \"executed prestart\"",
+    "start": "echo \"executed start\"",
+    "poststart": "echo \"executed poststart\"",
+    "prerestart": "echo \"executed prerestart\"",
+    "restart": "echo \"executed restart\"",
+    "postrestart": "echo \"executed postrestart\"",
+    "preshrinkwrap": "echo \"executed preshrinkwrap\"",
+    "shrinkwrap": "echo \"executed shrinkwrap\"",
+    "postshrinkwrap": "echo \"executed postshrinkwrap\""
+  },
+  "keywords": [
+    "supply-chain",
+    "security",
+    "test",
+    "hooks",
+    "lifecycle"
+  ],
+  "author": "",
+  "license": "MIT"
+}
